@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+.env
+.env.*
+*.mp4
+source/*.csv
+source/take*.jpg
+source/depth*.png
+source/pelagia_v2_boards.jpg
